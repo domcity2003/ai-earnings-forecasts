@@ -1,0 +1,667 @@
+{
+  "design": "chronological_pre_release_event_benchmark",
+  "limitations": "EPS consensus uses the vendor's pre-release event benchmark at date precision. The filing cutoff constrains disclosure features only. These scores depend on the selection and basis alignment of the supplied events.",
+  "holdout_start": "2025-11-30",
+  "holdout_end_exclusive": "2026-11-30",
+  "last_training_release_date": "2025-11-26",
+  "training_rows": 1804,
+  "training_issuers": 464,
+  "rows": 1837,
+  "issuers": 476,
+  "ridge_penalty": 10.0,
+  "training_residual_clip_eps": null,
+  "scores": {
+    "consensus": {
+      "mae_eps": 0.4206387697332607,
+      "median_absolute_error_eps": 0.1299999999999999,
+      "mean_scaled_absolute_error": 0.17128464109151734
+    },
+    "controls": {
+      "mae_eps": 0.4752892038534312,
+      "median_absolute_error_eps": 0.17088247326229822,
+      "mean_scaled_absolute_error": 0.21645007513964412
+    },
+    "controls_plus_generic_mentions": {
+      "mae_eps": 0.48408967417627385,
+      "median_absolute_error_eps": 0.1839814808802578,
+      "mean_scaled_absolute_error": 0.2227915243809179
+    },
+    "controls_plus_generic_mentions_plus_ai": {
+      "mae_eps": 0.4882994604637583,
+      "median_absolute_error_eps": 0.19045091418977744,
+      "mean_scaled_absolute_error": 0.22576884401581068
+    }
+  },
+  "ai_improvement_beyond_generic_mentions_eps": -0.0042097862874844365,
+  "ai_issuer_weighted_improvement_eps": -0.003708806647839706,
+  "issuer_bootstrap_95pct_interval": [
+    -0.0072765293809227685,
+    -0.0001296164969782001
+  ],
+  "full_model_vs_consensus": {
+    "mae_improvement_eps": -0.06766069073049753,
+    "issuer_weighted_improvement_eps": -0.06901118974829536,
+    "issuer_bootstrap_95pct_interval": [
+      -0.09506240778965239,
+      -0.044978783057161395
+    ]
+  },
+  "issuer_bootstrap_limitations": "Resamples holdout issuers with their paired errors, conditional on the fitted models and observed quarters. It does not capture common shocks or training uncertainty.",
+  "ai_leave_one_issuer_range_eps": [
+    -0.0041593419489462545,
+    -0.003285017719943343
+  ],
+  "generic_mentions_covered_rows": 1829,
+  "control_covered_rows": {
+    "release_calendar_quarter": 1837,
+    "last_surprise_eps": 1825,
+    "last_absolute_surprise_eps": 1825,
+    "last_consensus_eps": 1825,
+    "filing_age_days": 1829,
+    "log_filing_words": 1829,
+    "log_assets": 1775,
+    "log_revenue": 1682,
+    "net_margin": 1675,
+    "operating_margin": 1326,
+    "capex_to_sales": 1099,
+    "operating_cash_to_sales": 1632,
+    "liabilities_to_assets": 1261,
+    "annual_diluted_eps": 1709
+  },
+  "signal_families": {
+    "deployment": {
+      "covered_rows": 1829,
+      "positive_count_rows": 1235,
+      "cohort_rows": 1837,
+      "standalone_mae_improvement_eps": -0.0015467132731461913,
+      "drop_family_mae_increase_eps": -0.0035785399189938137
+    },
+    "usage": {
+      "covered_rows": 1829,
+      "positive_count_rows": 876,
+      "cohort_rows": 1837,
+      "standalone_mae_improvement_eps": 0.0002217895478365731,
+      "drop_family_mae_increase_eps": -0.0005349793389819504
+    },
+    "spending": {
+      "covered_rows": 1829,
+      "positive_count_rows": 677,
+      "cohort_rows": 1837,
+      "standalone_mae_improvement_eps": -0.0009227209911576772,
+      "drop_family_mae_increase_eps": -0.0021683167323866552
+    },
+    "monetization": {
+      "covered_rows": 1829,
+      "positive_count_rows": 360,
+      "cohort_rows": 1837,
+      "standalone_mae_improvement_eps": 0.00033050870513091934,
+      "drop_family_mae_increase_eps": 0.00016468506642831248
+    },
+    "workforce": {
+      "covered_rows": 1829,
+      "positive_count_rows": 180,
+      "cohort_rows": 1837,
+      "standalone_mae_improvement_eps": -0.00025038187005661653,
+      "drop_family_mae_increase_eps": -0.0001421652581591856
+    }
+  },
+  "by_quarter": {
+    "2025-Q4": {
+      "rows": 18,
+      "issuers": 18,
+      "scores": {
+        "consensus": {
+          "mae_eps": 0.28055555555555567,
+          "median_absolute_error_eps": 0.1299999999999999,
+          "mean_scaled_absolute_error": 0.0884841826258024
+        },
+        "controls": {
+          "mae_eps": 0.19892746573774514,
+          "median_absolute_error_eps": 0.08504766577600517,
+          "mean_scaled_absolute_error": 0.08065217252449842
+        },
+        "controls_plus_generic_mentions": {
+          "mae_eps": 0.2417032640830788,
+          "median_absolute_error_eps": 0.15882852634089173,
+          "mean_scaled_absolute_error": 0.10723710541844954
+        },
+        "controls_plus_generic_mentions_plus_ai": {
+          "mae_eps": 0.24210575545105303,
+          "median_absolute_error_eps": 0.20354562674806065,
+          "mean_scaled_absolute_error": 0.10942423950623602
+        }
+      },
+      "ai_mae_improvement_eps": -0.00040249136797421766
+    },
+    "2026-Q1": {
+      "rows": 446,
+      "issuers": 445,
+      "scores": {
+        "consensus": {
+          "mae_eps": 0.35298172645739906,
+          "median_absolute_error_eps": 0.08000000000000007,
+          "mean_scaled_absolute_error": 0.181568395667059
+        },
+        "controls": {
+          "mae_eps": 0.450178085362526,
+          "median_absolute_error_eps": 0.15352413505847196,
+          "mean_scaled_absolute_error": 0.25063231905195155
+        },
+        "controls_plus_generic_mentions": {
+          "mae_eps": 0.46180113984615456,
+          "median_absolute_error_eps": 0.17285566961485632,
+          "mean_scaled_absolute_error": 0.2582727884443656
+        },
+        "controls_plus_generic_mentions_plus_ai": {
+          "mae_eps": 0.4629013245114879,
+          "median_absolute_error_eps": 0.1805301402514845,
+          "mean_scaled_absolute_error": 0.2603305487511271
+        }
+      },
+      "ai_mae_improvement_eps": -0.0011001846653334074
+    },
+    "2026-Q2": {
+      "rows": 462,
+      "issuers": 461,
+      "scores": {
+        "consensus": {
+          "mae_eps": 0.41642028138528137,
+          "median_absolute_error_eps": 0.1299999999999999,
+          "mean_scaled_absolute_error": 0.17750993834973483
+        },
+        "controls": {
+          "mae_eps": 0.46390471791241206,
+          "median_absolute_error_eps": 0.18118103644050268,
+          "mean_scaled_absolute_error": 0.2216325654781733
+        },
+        "controls_plus_generic_mentions": {
+          "mae_eps": 0.4794356731062153,
+          "median_absolute_error_eps": 0.20120255445157276,
+          "mean_scaled_absolute_error": 0.2325052522406596
+        },
+        "controls_plus_generic_mentions_plus_ai": {
+          "mae_eps": 0.47910452121313546,
+          "median_absolute_error_eps": 0.20100256474362357,
+          "mean_scaled_absolute_error": 0.23272331384787492
+        }
+      },
+      "ai_mae_improvement_eps": 0.0003311518930799123
+    },
+    "2026-Q3": {
+      "rows": 466,
+      "issuers": 463,
+      "scores": {
+        "consensus": {
+          "mae_eps": 0.45582381974248926,
+          "median_absolute_error_eps": 0.14500000000000002,
+          "mean_scaled_absolute_error": 0.17031015615770817
+        },
+        "controls": {
+          "mae_eps": 0.49369744578422403,
+          "median_absolute_error_eps": 0.16584148461122994,
+          "mean_scaled_absolute_error": 0.20300084232901955
+        },
+        "controls_plus_generic_mentions": {
+          "mae_eps": 0.5036914122042225,
+          "median_absolute_error_eps": 0.1841296383286966,
+          "mean_scaled_absolute_error": 0.2100927992945225
+        },
+        "controls_plus_generic_mentions_plus_ai": {
+          "mae_eps": 0.5094633027551674,
+          "median_absolute_error_eps": 0.18812380996486444,
+          "mean_scaled_absolute_error": 0.21328677738313304
+        }
+      },
+      "ai_mae_improvement_eps": -0.005771890550944853
+    },
+    "2026-Q4": {
+      "rows": 445,
+      "issuers": 445,
+      "scores": {
+        "consensus": {
+          "mae_eps": 0.46164831460674155,
+          "median_absolute_error_eps": 0.14000000000000057,
+          "mean_scaled_absolute_error": 0.15888436324331479
+        },
+        "controls": {
+          "mae_eps": 0.5041778822759649,
+          "median_absolute_error_eps": 0.178303720925844,
+          "mean_scaled_absolute_error": 0.19638740865769824
+        },
+        "controls_plus_generic_mentions": {
+          "mae_eps": 0.5005377197184169,
+          "median_absolute_error_eps": 0.17658048573754903,
+          "mean_scaled_absolute_error": 0.1951178151406625
+        },
+        "controls_plus_generic_mentions_plus_ai": {
+          "mae_eps": 0.5110966891175389,
+          "median_absolute_error_eps": 0.19607991091756993,
+          "mean_scaled_absolute_error": 0.2016865081902721
+        }
+      },
+      "ai_mae_improvement_eps": -0.010558969399122004
+    }
+  },
+  "by_sector": {
+    "Communication Services": {
+      "rows": 75,
+      "issuers": 19,
+      "scores": {
+        "consensus": {
+          "mae_eps": 1.2597503999999997,
+          "median_absolute_error_eps": 0.18999999999999995,
+          "mean_scaled_absolute_error": 0.5375928956260221
+        },
+        "controls": {
+          "mae_eps": 1.998854337088269,
+          "median_absolute_error_eps": 0.9439839070784976,
+          "mean_scaled_absolute_error": 1.1451311405507227
+        },
+        "controls_plus_generic_mentions": {
+          "mae_eps": 1.984099025958755,
+          "median_absolute_error_eps": 0.9590242699339797,
+          "mean_scaled_absolute_error": 1.140763063511661
+        },
+        "controls_plus_generic_mentions_plus_ai": {
+          "mae_eps": 1.9959453999889918,
+          "median_absolute_error_eps": 0.9487881463017142,
+          "mean_scaled_absolute_error": 1.1521675945699243
+        }
+      },
+      "ai_mae_improvement_eps": -0.011846374030237144
+    },
+    "Consumer Discretionary": {
+      "rows": 169,
+      "issuers": 45,
+      "scores": {
+        "consensus": {
+          "mae_eps": 0.40363668639053263,
+          "median_absolute_error_eps": 0.10000000000000009,
+          "mean_scaled_absolute_error": 0.12633835211155678
+        },
+        "controls": {
+          "mae_eps": 0.4905191720034314,
+          "median_absolute_error_eps": 0.15448879694076778,
+          "mean_scaled_absolute_error": 0.15780408867067666
+        },
+        "controls_plus_generic_mentions": {
+          "mae_eps": 0.491230951962574,
+          "median_absolute_error_eps": 0.15792468659897407,
+          "mean_scaled_absolute_error": 0.16002128121152456
+        },
+        "controls_plus_generic_mentions_plus_ai": {
+          "mae_eps": 0.4942579573946053,
+          "median_absolute_error_eps": 0.16115179643637623,
+          "mean_scaled_absolute_error": 0.16206806148137584
+        }
+      },
+      "ai_mae_improvement_eps": -0.0030270054320314203
+    },
+    "Consumer Staples": {
+      "rows": 105,
+      "issuers": 27,
+      "scores": {
+        "consensus": {
+          "mae_eps": 0.18850476190476192,
+          "median_absolute_error_eps": 0.050000000000000044,
+          "mean_scaled_absolute_error": 0.13657313069274074
+        },
+        "controls": {
+          "mae_eps": 0.23148430030178854,
+          "median_absolute_error_eps": 0.12872942666746023,
+          "mean_scaled_absolute_error": 0.17539855225596288
+        },
+        "controls_plus_generic_mentions": {
+          "mae_eps": 0.23251927594627975,
+          "median_absolute_error_eps": 0.14586478707939166,
+          "mean_scaled_absolute_error": 0.1793853384620467
+        },
+        "controls_plus_generic_mentions_plus_ai": {
+          "mae_eps": 0.23751908143844902,
+          "median_absolute_error_eps": 0.13331773859344676,
+          "mean_scaled_absolute_error": 0.18415292893272936
+        }
+      },
+      "ai_mae_improvement_eps": -0.004999805492169245
+    },
+    "Energy": {
+      "rows": 82,
+      "issuers": 21,
+      "scores": {
+        "consensus": {
+          "mae_eps": 0.47341707317073173,
+          "median_absolute_error_eps": 0.14754999999999996,
+          "mean_scaled_absolute_error": 0.16058584965355738
+        },
+        "controls": {
+          "mae_eps": 0.46471730955780394,
+          "median_absolute_error_eps": 0.1590186976719533,
+          "mean_scaled_absolute_error": 0.1779993228463804
+        },
+        "controls_plus_generic_mentions": {
+          "mae_eps": 0.48462875805881406,
+          "median_absolute_error_eps": 0.22049901238422165,
+          "mean_scaled_absolute_error": 0.1944002728684265
+        },
+        "controls_plus_generic_mentions_plus_ai": {
+          "mae_eps": 0.48167840301603576,
+          "median_absolute_error_eps": 0.20779919166001332,
+          "mean_scaled_absolute_error": 0.19086035092709902
+        }
+      },
+      "ai_mae_improvement_eps": 0.002950355042778288
+    },
+    "Financials": {
+      "rows": 276,
+      "issuers": 74,
+      "scores": {
+        "consensus": {
+          "mae_eps": 0.40428804347826086,
+          "median_absolute_error_eps": 0.13,
+          "mean_scaled_absolute_error": 0.13053192395068416
+        },
+        "controls": {
+          "mae_eps": 0.42171100160022246,
+          "median_absolute_error_eps": 0.18765491099167764,
+          "mean_scaled_absolute_error": 0.1538601231714547
+        },
+        "controls_plus_generic_mentions": {
+          "mae_eps": 0.45020075224099687,
+          "median_absolute_error_eps": 0.23805553616533115,
+          "mean_scaled_absolute_error": 0.1692902568847442
+        },
+        "controls_plus_generic_mentions_plus_ai": {
+          "mae_eps": 0.4512332446892989,
+          "median_absolute_error_eps": 0.23543707879905806,
+          "mean_scaled_absolute_error": 0.17117515697466062
+        }
+      },
+      "ai_mae_improvement_eps": -0.001032492448302042
+    },
+    "Health Care": {
+      "rows": 222,
+      "issuers": 58,
+      "scores": {
+        "consensus": {
+          "mae_eps": 0.33803909909909907,
+          "median_absolute_error_eps": 0.13000000000000012,
+          "mean_scaled_absolute_error": 0.11768233267581046
+        },
+        "controls": {
+          "mae_eps": 0.354102806523741,
+          "median_absolute_error_eps": 0.18207222662806777,
+          "mean_scaled_absolute_error": 0.13982735327568213
+        },
+        "controls_plus_generic_mentions": {
+          "mae_eps": 0.35905581329302555,
+          "median_absolute_error_eps": 0.17992265386351175,
+          "mean_scaled_absolute_error": 0.14423232632373667
+        },
+        "controls_plus_generic_mentions_plus_ai": {
+          "mae_eps": 0.35770530889459423,
+          "median_absolute_error_eps": 0.18521400604040017,
+          "mean_scaled_absolute_error": 0.14361957650503762
+        }
+      },
+      "ai_mae_improvement_eps": 0.001350504398431395
+    },
+    "Industrials": {
+      "rows": 316,
+      "issuers": 81,
+      "scores": {
+        "consensus": {
+          "mae_eps": 0.35575253164556964,
+          "median_absolute_error_eps": 0.11000000000000032,
+          "mean_scaled_absolute_error": 0.1580123363803459
+        },
+        "controls": {
+          "mae_eps": 0.39654721689580164,
+          "median_absolute_error_eps": 0.16358679054411457,
+          "mean_scaled_absolute_error": 0.1853875107766538
+        },
+        "controls_plus_generic_mentions": {
+          "mae_eps": 0.3982019982742959,
+          "median_absolute_error_eps": 0.16996339951387895,
+          "mean_scaled_absolute_error": 0.18708538862827645
+        },
+        "controls_plus_generic_mentions_plus_ai": {
+          "mae_eps": 0.4070915645915554,
+          "median_absolute_error_eps": 0.18702859794962814,
+          "mean_scaled_absolute_error": 0.1908272287528743
+        }
+      },
+      "ai_mae_improvement_eps": -0.008889566317259488
+    },
+    "Information Technology": {
+      "rows": 269,
+      "issuers": 69,
+      "scores": {
+        "consensus": {
+          "mae_eps": 0.43388215613382897,
+          "median_absolute_error_eps": 0.15000000000000002,
+          "mean_scaled_absolute_error": 0.13751816451011095
+        },
+        "controls": {
+          "mae_eps": 0.41786262203939933,
+          "median_absolute_error_eps": 0.14171111925885493,
+          "mean_scaled_absolute_error": 0.13868868700404685
+        },
+        "controls_plus_generic_mentions": {
+          "mae_eps": 0.4263599747286347,
+          "median_absolute_error_eps": 0.1633669104484412,
+          "mean_scaled_absolute_error": 0.14526972423704573
+        },
+        "controls_plus_generic_mentions_plus_ai": {
+          "mae_eps": 0.4345604228148981,
+          "median_absolute_error_eps": 0.1621589775464527,
+          "mean_scaled_absolute_error": 0.15161821913589166
+        }
+      },
+      "ai_mae_improvement_eps": -0.008200448086263398
+    },
+    "Materials": {
+      "rows": 94,
+      "issuers": 24,
+      "scores": {
+        "consensus": {
+          "mae_eps": 0.26409829787234046,
+          "median_absolute_error_eps": 0.10000000000000009,
+          "mean_scaled_absolute_error": 0.17711711986512263
+        },
+        "controls": {
+          "mae_eps": 0.30098355427943735,
+          "median_absolute_error_eps": 0.11352798078136825,
+          "mean_scaled_absolute_error": 0.2067463682700784
+        },
+        "controls_plus_generic_mentions": {
+          "mae_eps": 0.31458393451640854,
+          "median_absolute_error_eps": 0.14502979817810235,
+          "mean_scaled_absolute_error": 0.21766639902500118
+        },
+        "controls_plus_generic_mentions_plus_ai": {
+          "mae_eps": 0.32348678345902826,
+          "median_absolute_error_eps": 0.1504520203389933,
+          "mean_scaled_absolute_error": 0.22442688266553815
+        }
+      },
+      "ai_mae_improvement_eps": -0.008902848942619727
+    },
+    "Real Estate": {
+      "rows": 119,
+      "issuers": 30,
+      "scores": {
+        "consensus": {
+          "mae_eps": 0.7910547899159663,
+          "median_absolute_error_eps": 0.36,
+          "mean_scaled_absolute_error": 0.41463529771574076
+        },
+        "controls": {
+          "mae_eps": 0.8117879826665518,
+          "median_absolute_error_eps": 0.36154198103902585,
+          "mean_scaled_absolute_error": 0.41893938731284813
+        },
+        "controls_plus_generic_mentions": {
+          "mae_eps": 0.8286711236776164,
+          "median_absolute_error_eps": 0.39630915201440503,
+          "mean_scaled_absolute_error": 0.4249591744488109
+        },
+        "controls_plus_generic_mentions_plus_ai": {
+          "mae_eps": 0.8301966202115176,
+          "median_absolute_error_eps": 0.353463327960446,
+          "mean_scaled_absolute_error": 0.42657227927800434
+        }
+      },
+      "ai_mae_improvement_eps": -0.001525496533901293
+    },
+    "Utilities": {
+      "rows": 110,
+      "issuers": 28,
+      "scores": {
+        "consensus": {
+          "mae_eps": 0.15166636363636363,
+          "median_absolute_error_eps": 0.06999999999999984,
+          "mean_scaled_absolute_error": 0.09458032275145933
+        },
+        "controls": {
+          "mae_eps": 0.18426847105395375,
+          "median_absolute_error_eps": 0.10213156541220259,
+          "mean_scaled_absolute_error": 0.12152315186316304
+        },
+        "controls_plus_generic_mentions": {
+          "mae_eps": 0.18747250099659576,
+          "median_absolute_error_eps": 0.10873174742763621,
+          "mean_scaled_absolute_error": 0.12654465316163532
+        },
+        "controls_plus_generic_mentions_plus_ai": {
+          "mae_eps": 0.1877607160673131,
+          "median_absolute_error_eps": 0.10838932372493526,
+          "mean_scaled_absolute_error": 0.12614423102507055
+        }
+      },
+      "ai_mae_improvement_eps": -0.0002882150707173446
+    }
+  },
+  "sources": [
+    {
+      "file": "constituents.csv",
+      "sha256": "5307d7ebfe868913b59c53463993b4ce4544a9bd031cf9d4fe4f093d743c4995",
+      "first_report_date": null,
+      "last_report_date": null
+    },
+    {
+      "file": "firstrate-2025.csv",
+      "sha256": "58a142d5fa6c0512fae4b3c3849a3f054fecad9dc869f3eab7024c4ef8708ce9",
+      "first_report_date": "2024-11-30",
+      "last_report_date": "2025-11-29"
+    },
+    {
+      "file": "firstrate-2026.csv",
+      "sha256": "f727ebc63c7c5fb52e81a0d82877e5eacb977df4f59ad0f26864e808112b1a74",
+      "first_report_date": "2025-11-30",
+      "last_report_date": "2026-11-27"
+    }
+  ],
+  "annual_disclosures_sha256": "f6a9d8c4c7808a5caed7a1675d4651e361949eaab83bb36fcd062c43355cfe06",
+  "quality_exclusions_sha256": "75ec2db14c48b88f5cde43f96c06168609faabd40ccf369a6359729bfb03c213",
+  "consensus_timing": "Vendor pre-release consensus without an observed-at timestamp",
+  "eps_basis": "Unverified vendor EPS accounting and share basis",
+  "vendor_coverage": {
+    "constituent_issuers": 500,
+    "constituent_tickers": 503,
+    "included": 3988,
+    "included_issuers": 497,
+    "missing_eps_pair": 1516,
+    "noncanonical_share_class": 37,
+    "outside_constituents": 88837,
+    "vendor_rows_in_window": 94378
+  },
+  "match_coverage": {
+    "training": {
+      "vendor_pairs": 1990,
+      "missing_sec_metadata": 69,
+      "no_nearby_periodic_filing": 89,
+      "matched_fiscal_period": 1805,
+      "periodic_filing_same_day": 862,
+      "duplicate_issuer_quarter": 27
+    },
+    "holdout": {
+      "vendor_pairs": 1998,
+      "missing_sec_metadata": 66,
+      "no_nearby_periodic_filing": 78,
+      "matched_fiscal_period": 1840,
+      "periodic_filing_same_day": 915,
+      "duplicate_issuer_quarter": 14
+    }
+  },
+  "documented_quality_exclusions": 4,
+  "clipped_training_sensitivity": {
+    "training_rows": 1804,
+    "rows": 1837,
+    "training_residual_clip_eps": 1.689249999999999,
+    "scores": {
+      "consensus": {
+        "mae_eps": 0.4206387697332607,
+        "median_absolute_error_eps": 0.1299999999999999,
+        "mean_scaled_absolute_error": 0.17128464109151734
+      },
+      "controls": {
+        "mae_eps": 0.39817159718512735,
+        "median_absolute_error_eps": 0.12193860420956182,
+        "mean_scaled_absolute_error": 0.16997765955870656
+      },
+      "controls_plus_generic_mentions": {
+        "mae_eps": 0.3986956641856174,
+        "median_absolute_error_eps": 0.12377263561051643,
+        "mean_scaled_absolute_error": 0.1705552484699347
+      },
+      "controls_plus_generic_mentions_plus_ai": {
+        "mae_eps": 0.3995197566693582,
+        "median_absolute_error_eps": 0.1254785626310264,
+        "mean_scaled_absolute_error": 0.17097195485572766
+      }
+    },
+    "ai_improvement_beyond_generic_mentions_eps": -0.0008240924837407907,
+    "ai_issuer_weighted_improvement_eps": -0.0008157319759720114,
+    "issuer_bootstrap_95pct_interval": [
+      -0.0017790175214826237,
+      0.00015936270136562126
+    ]
+  },
+  "unfiltered_sensitivity": {
+    "training_rows": 1805,
+    "rows": 1840,
+    "training_residual_clip_eps": null,
+    "scores": {
+      "consensus": {
+        "mae_eps": 0.5306501195652173,
+        "median_absolute_error_eps": 0.1299999999999999,
+        "mean_scaled_absolute_error": 0.1726040344056941
+      },
+      "controls": {
+        "mae_eps": 1.5760655418657852,
+        "median_absolute_error_eps": 0.5710383196060181,
+        "mean_scaled_absolute_error": 0.571591962305831
+      },
+      "controls_plus_generic_mentions": {
+        "mae_eps": 1.573796511786003,
+        "median_absolute_error_eps": 0.566790845849734,
+        "mean_scaled_absolute_error": 0.5681542587052901
+      },
+      "controls_plus_generic_mentions_plus_ai": {
+        "mae_eps": 1.5691493878806266,
+        "median_absolute_error_eps": 0.5691527192816734,
+        "mean_scaled_absolute_error": 0.5672857906703576
+      }
+    },
+    "ai_improvement_beyond_generic_mentions_eps": 0.004647123905376833,
+    "ai_issuer_weighted_improvement_eps": 0.004889888254895728,
+    "issuer_bootstrap_95pct_interval": [
+      0.00042196189594116516,
+      0.009828420460259618
+    ]
+  },
+  "holdout_filing_status": {
+    "observed": 1829,
+    "no_prior_annual_filing": 8
+  }
+}

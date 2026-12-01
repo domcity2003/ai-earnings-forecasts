@@ -1,0 +1,42 @@
+[
+  {
+    "cik": "0000906163",
+    "ticker": "NVR",
+    "release_date": "2025-10-22",
+    "reason": "Vendor actual conflicts with the original issuer release.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/906163/000090616325000115/q32025ex991_earningsrelease.htm",
+      "https://nvri.gcs-web.com/earnings-estimates"
+    ]
+  },
+  {
+    "cik": "0000906163",
+    "ticker": "NVR",
+    "release_date": "2026-04-22",
+    "reason": "Vendor actual conflicts with the original issuer release and issuer-linked EPS history.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/906163/000090616326000034/q12026ex991_earningsrelease.htm",
+      "https://nvri.gcs-web.com/earnings-estimates"
+    ]
+  },
+  {
+    "cik": "0001075531",
+    "ticker": "BKNG",
+    "release_date": "2026-04-28",
+    "reason": "Vendor estimate and actual use inconsistent share scales around the announced 25-for-1 split.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000024/q1-26bkngearningsrelease.htm",
+      "https://www.zacks.com/stock/news/2911149/booking-holdings-q1-earnings-revenues-beat-estimates-rise-yy"
+    ]
+  },
+  {
+    "cik": "0000906163",
+    "ticker": "NVR",
+    "release_date": "2026-07-23",
+    "reason": "Vendor actual conflicts with the original issuer release and issuer-linked EPS history.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/906163/000090616326000086/q22026ex991_earningsrelease.htm",
+      "https://nvri.gcs-web.com/earnings-estimates"
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+.venv/
+.uv-cache/
+__pycache__/
+.ruff_cache/
+*.pyc
+.env
+.env.*
+data/
+out/

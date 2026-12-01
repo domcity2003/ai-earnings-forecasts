@@ -1,0 +1,57 @@
+{
+  "design": "Hash-selected sample of up to four matched holdout 10-Q events per sector",
+  "sampled_rows": 44,
+  "tolerance_eps": 0.005,
+  "classification": {
+    "equals_gaap": 13,
+    "no_unique_gaap_fact": 5,
+    "differs_from_gaap": 26
+  },
+  "by_sector": {
+    "Communication Services": {
+      "equals_gaap": 2,
+      "no_unique_gaap_fact": 1,
+      "differs_from_gaap": 1
+    },
+    "Consumer Discretionary": {
+      "equals_gaap": 2,
+      "differs_from_gaap": 2
+    },
+    "Consumer Staples": {
+      "differs_from_gaap": 2,
+      "equals_gaap": 1,
+      "no_unique_gaap_fact": 1
+    },
+    "Energy": {
+      "no_unique_gaap_fact": 2,
+      "differs_from_gaap": 2
+    },
+    "Financials": {
+      "differs_from_gaap": 3,
+      "equals_gaap": 1
+    },
+    "Health Care": {
+      "differs_from_gaap": 4
+    },
+    "Industrials": {
+      "differs_from_gaap": 3,
+      "equals_gaap": 1
+    },
+    "Information Technology": {
+      "equals_gaap": 2,
+      "differs_from_gaap": 2
+    },
+    "Materials": {
+      "differs_from_gaap": 4
+    },
+    "Real Estate": {
+      "equals_gaap": 3,
+      "no_unique_gaap_fact": 1
+    },
+    "Utilities": {
+      "differs_from_gaap": 3,
+      "equals_gaap": 1
+    }
+  },
+  "interpretation": "Numerical agreement with an as-filed GAAP diluted actual is a reconciliation check. It does not establish the estimate's accounting or share basis."
+}
